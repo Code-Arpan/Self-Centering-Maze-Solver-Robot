@@ -154,8 +154,6 @@ Follow the wiring diagram and documentation.
 3. Select board and COM port
 4. Upload
 
----
-
 ### Step 3 — Power the Robot
 
 * Connect battery to motor driver
@@ -166,6 +164,7 @@ Follow the wiring diagram and documentation.
 ## 🎥 Demo Video
 
 Watch robot in action:
+
 👉 `videos/demo_run.mp4`
 
 ---
@@ -199,7 +198,7 @@ This project is open-source under the **MIT License**.
 
 ## 👨‍💻 Author
 
-**Arpan Paul**
-Team Leader — Brute Force
-B.Tech Student — NIT Silchar
+**Arpan Paul**,
+Team Leader — Brute Force,
+B.Tech Student — NIT Silchar,
 Robotics • Embedded Systems • AI Enthusiast
