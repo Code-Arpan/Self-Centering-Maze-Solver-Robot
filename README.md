@@ -128,9 +128,10 @@ Self-Centering-Maze-Solver-Robot/
 │   └── Maze_Robot_Full_Documentation.pdf
 │
 ├── images/
-│   ├── robot.jpg
-│   ├── team.jpg
-│   └── wiring.jpg
+│   ├── robot.jpeg
+│   ├── team.jpeg
+|   ├── certificate.jpeg
+│   └── wiring_diagram.jpeg
 │
 ├── videos/
 │   └── demo_run.mp4
@@ -165,7 +166,6 @@ Follow the wiring diagram and documentation.
 ## 🎥 Demo Video
 
 Watch robot in action:
-
 👉 `videos/demo_run.mp4`
 
 ---
@@ -185,7 +185,6 @@ Watch robot in action:
 Contributions are welcome.
 
 To contribute:
-
 1. Fork the repository
 2. Make improvements
 3. Submit a Pull Request
